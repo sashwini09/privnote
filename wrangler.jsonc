@@ -1,0 +1,24 @@
+
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "privnote-app",
+  "main": "src/index.js",
+  "compatibility_date": "2026-10-14",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "privnote_db",
+      "database_name": "privnote-db",
+      "database_id": "c6fba8c6-2d97-42fd-a6e1-6adbafe5e401"
+      
+      
+    }
+  ]
+}
